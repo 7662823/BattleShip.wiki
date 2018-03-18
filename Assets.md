@@ -18,4 +18,13 @@ These Audio Assets include, but are not limited to:
 ***
 ## **Image Files**
 
+Battle Ship Contains many different custom Image Assets to assist with the user interface along with making the game play more immersive.
 
+Some of these Visual Assets include:
+* Splash Screen animation
+* Missile Launching
+* Missile Smoke
+* Custom Boat model for all 5 ships
+* Boat Explosion and sinking
+* Various Button Displays
+* Background for different menus and game screen
