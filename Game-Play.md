@@ -22,10 +22,13 @@ Once both players have selected the placement of each of their ships, the game c
 **Note: Once the game has started, ship placement cannot be changed!**
 ***
 
-Attacking
+**Attacking**
 
 When it is your turn to attack, you can Fire a missile in attempt to take out your opponent.
 
 This is easily done by clicking on the desired location on screen on the grid.
 
 After your missile has been fired, you will be be notified if your attack Hit or Missed, this will then be displayed on your grid screen to help keep track of your opponents status.
+***
+**Winner**:
+The Winner of the game is the player who successfully sunk all of the opponents ships before losing their own.
