@@ -2,6 +2,14 @@ Intro Screen:
 
 Main Menu:
 
+image::file:///C:/Users/Sean/Documents/Uni/2018/DevProject/Main%20Menu.jpg[Main Menu]
+
+image::BattleShip/BattleShip.jpg[MM]
+
+
+MM2[BattleShip/BattleShip.jpg]
+
+
 Options:
 
 Game Preview:
