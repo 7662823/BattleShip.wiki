@@ -1,4 +1,4 @@
-## Welcome to the Battle Ship Wiki !
+## Welcome to the Battle Ship Wiki!
 
 Game Title: Battle Ships
 
