@@ -16,7 +16,7 @@ This is the options screen. Each item in the middle of the screen will open a va
 Game Preview:
 
 image::https://github.com/7662823/BattleShip/blob/master/Gameplay.jpg[Gameplay]
-Here is a screenshot of the game play. From here you can pause the game and return to the options, main menu, or exit the game. Again, a mouse click or use of enter and directional keys is used to select in game options. See Gameplay for details on the game mechanics.
+Here is a screenshot of the game play. From here you can pause the game and return to the options, main menu, or exit the game. Again, a mouse click or use of enter and directional keys is used to select in game options. See https://github.com/7662823/BattleShip/wiki/Game-Play[Game Play] for details on the game mechanics.
 
 High-score:
 
