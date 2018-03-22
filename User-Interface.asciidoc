@@ -1,0 +1,7 @@
+image::https://github.com/7662823/BattleShip/blob/master/BattleShip.jpg[Main Menu]
+On each screen the player has the ability to either use a mouse to hover and click to select options, or use directional arrows on a keyboard to cycle options, hitting enter to select one.
+
+Game Preview:
+
+image::https://github.com/7662823/BattleShip/blob/master/Gameplay.jpg[Gameplay]
+Inside the game once again a mouse or arrow keys are used to select a variety of options, using enter or escape to select or escape each, or the click of a mouse. Hitting escape on the main screen will pull up the main menu. For details on the game mechanics, See https://github.com/7662823/BattleShip/wiki/Game-Play[Game Play].
