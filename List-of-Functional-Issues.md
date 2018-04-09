@@ -3,6 +3,6 @@
 * Once the Vertical orientation has been changed on screen, you cannot change back to horizontal View - Jack
 * Sometimes when clicking "play" it removes the selected ship from the board, preventing you from playing - Jack
 * Animations aren't working for hitting a ship or missing (splash or explosion animations) - Sean
-
+* When entering a high score it does not save - Jake
 *
 ***
