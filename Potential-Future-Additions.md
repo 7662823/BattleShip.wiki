@@ -7,6 +7,7 @@
 * Improved graphics (both animations as well as better images for game, better resolution) - Sean
 * Custom Game Modes - Jack
 * 3D - Jake
+* Moving Waves behind grid - Jake 
 * Different weapons that can be used eg. Nuke, Torpedos, Grenades -Jake 
 * More Strategic gameplay - Jake 
 
