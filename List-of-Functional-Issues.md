@@ -4,5 +4,5 @@
 * Sometimes when clicking "play" it removes the selected ship from the board, preventing you from playing - Jack
 * Animations aren't working for hitting a ship or missing (splash or explosion animations) - Sean
 * When entering a high score it does not save - Jake
-*
+* The only AI difficulty that works for Hard mode, other difficulties haven't been implemented - Sean.
 ***
