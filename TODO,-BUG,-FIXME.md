@@ -1,1 +1,6 @@
-There are no TODOs, FIXMEs or BUGs as of yet found within the codebase
+BUGS
+*After Code Conversion and debugging, splash animation is played, though animation is too fast. - Jack
+
+TODO
+
+FIXME
