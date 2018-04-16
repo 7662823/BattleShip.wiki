@@ -1,4 +1,4 @@
-# Loading Screen
+# Main Menu
 ![](https://github.com/7662823/BattleShip/blob/master/Screenshot_041618_062322_PM.jpg)
 On The left is the c# conversion and on the right is the vb version. Both run and have identical features upon startup.
 # Placement of Ships
